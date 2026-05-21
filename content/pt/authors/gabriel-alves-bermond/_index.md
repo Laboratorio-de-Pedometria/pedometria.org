@@ -3,7 +3,7 @@ authors:
   - gabriel-alves-bermond
 title: Gabriel Bermond
 user_groups:
-- Pesquisadores
+- Egressos
 bio: ""
 # email: 
 # education:
