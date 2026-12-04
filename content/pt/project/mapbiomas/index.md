@@ -97,7 +97,7 @@ Para o **estoque anual de COS** Adota-se uma abordagem de substituição espaço
 No caso da **granulometria**, emprega-se predição espacial estática em camadas alvo modelando as proporções composicionais de areia, silte, argila e fração grossa, posteriormente retrotransformadas para a escala percentual. As frações de terra fina são agregadas nos intervalos de profundidade de interesse e classificadas em diferentes esquemas texturais, com aplicação de máscaras de água permanente e rocha.
 
 <!-- Inserir imagem: triângulos_texturais_pt.png -->
-<img src="/mapbiomas/triangulos_texturais_pt.png" alt="Triângulos texturais" class="img-responsive ls-is-cached lazyloaded">
+<img src="triângulos_texturais_pt.png" alt="Triângulos texturais" class="img-responsive ls-is-cached lazyloaded">
 
 Já para a **pedregosidade**, o conteúdo gravimétrico predito de fragmentos grossos ao longo do perfil é convertido para base volumétrica a partir das densidades da fração grossa e da terra fina, permitindo identificar verticalmente a profundidade em que o volume acumulado atinge os limiares de pedregosidade dominante (50%) e extrema (90%).
 
