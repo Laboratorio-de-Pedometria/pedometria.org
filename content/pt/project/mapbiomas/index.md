@@ -34,8 +34,6 @@ image:
 #   icon: twitter
 ---
 
-## MapBiomas Solo
-
 O **MapBiomas** é uma rede colaborativa formada por ONGs, universidades e startups de tecnologia que produz mapas anuais de cobertura e uso da terra, além de monitorar mensalmente a superfície de água e as cicatrizes de fogo no Brasil desde 1985. Desde 2023, a iniciativa passou a mapear também as propriedades do solo em todo o território nacional com resolução espacial de 30 metros, frente liderada tecnicamente pelo Laboratório de Pedometria.
 
 O objetivo do **MapBiomas Solo** é revelar a dinâmica espaço-temporal do carbono orgânico do solo (COS) e sua relação com as mudanças na cobertura e uso da terra, o clima e o manejo, além de fornecer mapas espaciais de referência para atributos físicos do solo brasileiro. Empregando dados de campo padronizados, sensoriamento remoto, computação em nuvem e algoritmos de aprendizado de máquina, o projeto disponibiliza séries temporais anuais e mapas estáticos de alta resolução espacial.
